@@ -216,7 +216,7 @@ $selected = Array(array_get($_REQUEST, 'bulk_action', '') => 'selected="selected
 	if (!$in_group && $GLOBALS['user_system']->havePerm(PERM_EDITGROUP)) {
 		?>
 		<div class="bulk-action well" id="move-to-group-any">
-			<p>
+			<div>
 				<?php echo _('Move selected persons from: '); ?>
 				<?php
 				$GLOBALS['system']->includeDBClass('person_group');
@@ -225,7 +225,7 @@ $selected = Array(array_get($_REQUEST, 'bulk_action', '') => 'selected="selected
 				Person_Group::printChooser('groupid', NULL);
 				?>
 				<input type="hidden" name="membership_status" value="_PRESERVE_" />
-			</p>
+			</div>
 			<input type="submit" class="btn " value="Go" data-require-fields="#move-to-group-any [name=remove_from_groupid], #move-to-group-any [name=groupid]" data-set-form-action="?view=_edit_group&action=add_members" />
 		</div>
 		<?php
