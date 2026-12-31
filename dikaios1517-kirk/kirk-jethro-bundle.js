@@ -2407,7 +2407,7 @@ JethroGroupChooser.onPageLoad = function() {
 			$(this).removeClass('active');
 			treeContainer.hide(0);
 		} else {
-			$('.custom-treeview-wrapper').hide(400); // close any open ones
+			$('.custom-treeview-wrapper').hide(0); // close any open ones
 			$('.group-chooser-multi, select.group-chooser').removeClass('active');
 			$(this).addClass('active');
 
@@ -2420,7 +2420,7 @@ JethroGroupChooser.onPageLoad = function() {
 			});
 			$(document).on('mousedown', function(event) {
 				if ($(event.target).closest('.custom-treeview-wrapper').length == 0) {
-					$('.custom-treeview-wrapper').hide(400); // close any open ones
+					$('.custom-treeview-wrapper').hide(0); // close any open ones
 					$('.group-chooser-multi, select.group-chooser').removeClass('active');
 				}
 			})
