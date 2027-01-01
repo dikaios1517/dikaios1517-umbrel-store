@@ -669,3 +669,21 @@ input.btn-link {
   height: 28px;
   background: url("/kirk-logo.png") no-repeat center / contain;
 }
+
+/* Attendance Statistics tables (-34): upstream forces #333 text on cells
+   and a #CCC "Avg Headcount" footer band — flip to light text on dark. */
+#body table.attendance-stats th,
+#body table.attendance-stats td {
+  color: var(--kirk-text-bright) !important;
+}
+#body table.attendance-stats thead th {
+  color: var(--kirk-text-dim) !important;
+}
+#body .attendance-stats .headcount * {
+  background: var(--kirk-surface-raised) !important;
+  color: var(--kirk-text-bright) !important;
+}
+#body .attendance-stats .extras * {
+  background: var(--kirk-surface) !important;
+  color: var(--kirk-text) !important;
+}
