@@ -2,7 +2,7 @@ manifestVersion: 1
 id: dikaios1517-kirk
 category: utility
 name: Kirk
-version: "2.39.0-34"
+version: "2.39.0-35"
 tagline: Church membership, attendance and pastoral care - modern dark interface
 icon: https://raw.githubusercontent.com/Dikaios1517/dikaios1517-umbrel-store/master/dikaios1517-kirk/icon.png
 description: >-
@@ -103,7 +103,12 @@ releaseNotes: >-
   never opened. Choosers now sit in a <div> and both pickers work.
   2.39.0-34: attendance statistics tables — light, readable text for
   segments and figures (upstream forced near-black) and a dark footer
-  band for "Avg Headcount". 2.39.0-9: responsive header - the single-row header now applies only to
+  band for "Avg Headcount".
+  2.39.0-35: attendance statistics — a group or service now shows its
+  table (including Avg Headcount) even when nobody was marked present
+  or absent in the period, as long as a headcount was recorded; figures
+  without attendance data display as "-". Groups with neither data stay
+  hidden. 2.39.0-9: responsive header - the single-row header now applies only to
   wide screens; narrow windows get a stacked header with the hamburger menu
   working and the logo contained in the bar. 2.39.0-8: logo/title and user button edge-aligned with the content panels
   below. 2.39.0-7: header positioning fix - logo/title and user button were anchored

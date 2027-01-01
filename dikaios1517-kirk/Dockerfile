@@ -52,7 +52,7 @@ COPY folder_add.png folder_delete.png folder_edit.png document_new.png document_
 # theme, even though the custom-CSS filename itself only changes upstream.
 COPY kirk-favicon.png /var/www/html/kirk-favicon.png
 COPY favicon.ico /var/www/html/favicon.ico
-ARG KIRK_REV=34
+ARG KIRK_REV=35
 RUN sed -i "s/if (!defined('IS_PUBLIC')) echo 'Jethro - ';//" \
          /var/www/html/templates/head.template.php \
  && sed -i "s#customCSSFile; ?>\"#customCSSFile.\"?v=${KIRK_REV}\"; ?>\"#" \
@@ -75,6 +75,7 @@ COPY kirk-cache.conf "$APACHE_CONFDIR/conf-available/kirk-cache.conf"
 # sed above.
 COPY kirk-jethro-bundle.js /var/www/html/resources/js/jethro-2.39.0.js
 COPY kirk-bulk-actions.template.php /var/www/html/templates/bulk_actions.template.php
+COPY kirk-attendance-statistics.class.php /var/www/html/views/view_6_attendance__3_statistics.class.php
 RUN a2enconf kirk-cache
 
 # Silence the Apache ServerName warning.
